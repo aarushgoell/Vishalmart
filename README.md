@@ -101,6 +101,20 @@ Authentication is via `Authorization: Bearer <token>` header; `auth.middleware` 
    npm run preview  # serve built files locally
    ```
 
+### Deployed Frontend
+
+- Hosted at: [https://vishalmart.vercel.app](https://vishalmart.vercel.app)
+
+Use the credentials below to explore each role:
+
+| Role | Email | Password |
+|------|-------|----------|
+| Administrator | `test1234@gmail.com` | `Hello@123` |
+| Store Owner | `test_user1@gmail.com` | `Hello@123` |
+| Normal User | `test12345@gmail.com` | `Hello@123` |
+
+Normal users can self-register via the signup page; admins can create additional users and store owners from the dashboard.
+
 ## Frontend Highlights
 
 - **AuthContext** wraps Router, stores JWT/user in `localStorage`, exposes `login`, `logout`, `signup`, and `updatePassword`.
