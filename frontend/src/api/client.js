@@ -1,7 +1,13 @@
 import axios from "axios";
 
+const fallbackBaseUrl =
+  import.meta.env.VITE_API_URL ||
+  (import.meta.env.DEV
+    ? "http://localhost:3000"
+    : "https://vishalmart.onrender.com");
+
 const client = axios.create({
-  baseURL: import.meta.env.VITE_API_URL || "http://localhost:3000",
+  baseURL: fallbackBaseUrl,
   timeout: 12000,
 });
 
